@@ -1,0 +1,20 @@
+# Part 2b - AI models (installed AFTER PyTorch CUDA, see scripts/setup.ps1)
+# torch / torchvision come from https://download.pytorch.org/whl/cu130
+ultralytics>=8.3        # YOLO-World open-vocabulary object detection
+open_clip_torch>=2.26   # multilingual CLIP (xlm-roberta-base-ViT-B-32) for meaning search
+transformers>=5.2        # tokenizer for multilingual CLIP + Qwen3.5 / Florence-2 describers
+timm>=1.0
+# EasyOCR's own dependencies (EasyOCR itself is installed with --no-deps so it
+# doesn't pull opencv-python-headless, which would clash with opencv-python)
+scipy
+scikit-image
+python-bidi
+PyYAML
+Shapely
+pyclipper
+Pillow
+ninja
+# Part 3 - Yanwa (voice)
+boto3>=1.39             # AWS Bedrock (Pixtral Large / Nova 2 Lite); 1.39+ understands Bedrock API keys
+onnxruntime>=1.18       # runs the Silero voice-activity model on the CPU
+silero-vad>=6.0         # only its small ONNX model file is used (speech detection)

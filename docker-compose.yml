@@ -1,0 +1,18 @@
+# Multimedia database: PostgreSQL + pgvector (vector similarity search).
+# Started automatically by scripts\start-all.ps1 (Docker Desktop must be running).
+services:
+  db:
+    image: pgvector/pgvector:pg17
+    container_name: wol-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: wol
+      POSTGRES_PASSWORD: wol
+      POSTGRES_DB: wol
+    ports:
+      - "127.0.0.1:5433:5432"   # own port (5433) so it never clashes with another PostgreSQL install; laptop-only
+    volumes:
+      - wol-pgdata:/var/lib/postgresql/data
+
+volumes:
+  wol-pgdata:

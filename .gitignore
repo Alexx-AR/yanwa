@@ -1,0 +1,35 @@
+# Secrets — never commit
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+web/dist/
+
+# Downloaded tools (MediaMTX binary)
+tools/
+
+# Runtime data (frames, database dumps)
+data/
+
+# AI model weights (downloaded automatically on first run)
+*.pt
+
+# 3.2: server logs
+server/logs/
+
+# Other secrets / local files
+.env.*
+!.env.example
+*.pem
+*.key
+web/tsconfig.tsbuildinfo
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

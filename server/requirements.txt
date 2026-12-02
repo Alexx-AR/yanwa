@@ -1,0 +1,9 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+av>=14
+opencv-python>=4.10,<5   # 5.x dropped the bundled Haar face models
+numpy>=1.26
+python-dotenv>=1.0
+psycopg[binary,pool]>=3.2
+pgvector>=0.3
+python-multipart>=0.0.9
